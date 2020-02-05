@@ -1,0 +1,1 @@
+You're new to Helpful? Well, don't drop by here first!
